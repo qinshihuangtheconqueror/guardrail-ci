@@ -1,0 +1,8 @@
+{
+  "name": "GuardRail CI — Automated RAG & AI Workflow Regression Testing in CI/CD",
+  "short_name": "guardrail-ci",
+  "start_url": "/preview/guardrail-ci/",
+  "display": "standalone",
+  "theme_color": "#0c101b",
+  "background_color": "#07090f"
+}

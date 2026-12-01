@@ -1,0 +1,8 @@
+{
+  "name": "InvoiceCat VN — Shopee/TikTok & VietQR E-Invoice Reconciler",
+  "short_name": "vietqr-einvoice-reconciler",
+  "start_url": "/preview/vietqr-einvoice-reconciler/",
+  "display": "standalone",
+  "theme_color": "#0c101b",
+  "background_color": "#07090f"
+}

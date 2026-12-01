@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qinshihuangtheconqueror.github.io/guardrail-ci/sitemap.xml
