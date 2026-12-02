@@ -1,0 +1,28 @@
+name: GuardRail CI — RAG & Docs Regression Gate
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - '**/*.md'
+      - '**/*.mdx'
+      - 'openapi*.yaml'
+      - 'openapi*.json'
+
+jobs:
+  rag-regression-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run GuardRail CI Synthesizer & Citation Gate
+        run: |
+          node cli/guardrail-ci.mjs --docs ./docs --out ./guardrail-golden.json --strict
+      - name: Upload Golden Regression Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: guardrail-golden-suite
+          path: guardrail-golden.json

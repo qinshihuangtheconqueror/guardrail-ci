@@ -1,0 +1,21 @@
+{
+  "name": "guardrail-ci",
+  "version": "1.0.0",
+  "description": "Deterministic RAG & OpenAPI Regression Gate for GitHub Actions (<3 min, zero vendor lock-in)",
+  "type": "module",
+  "bin": {
+    "guardrail-ci": "./cli/guardrail-ci.mjs"
+  },
+  "scripts": {
+    "scan": "node cli/guardrail-ci.mjs --docs . --out ./guardrail-golden.json"
+  },
+  "keywords": [
+    "rag",
+    "llm-evaluation",
+    "github-actions",
+    "openapi",
+    "regression-testing",
+    "ai-qa"
+  ],
+  "license": "MIT"
+}
